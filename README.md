@@ -1,327 +1,139 @@
-# 👋 Hi, I'm Shaik Jameer
+# Hi, I'm Shaik Jameer 👋
 
-### Java Full Stack Developer | Software Engineer | Cloud & DevOps Enthusiast
+### Java Full Stack Developer | Software Engineer
 
-I am a software developer interested in designing, developing, and deploying modern full-stack applications. I focus on Java backend engineering, React frontend development, REST API design, database management, application security, containerization, and cloud technologies.
+Building full-stack web applications with Java, Spring Boot, React.js, and modern cloud technologies.
 
-I enjoy solving technical problems, understanding software architecture, writing maintainable code, and continuously improving my engineering skills.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/shaik-jameer-b0b803414/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/shaikjameer507">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:shaikjameer507@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/shaik-jameer-b0b803414/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/shaikjameer507)
+[![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:shaikjameer507@gmail.com)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech in Electronics and Communication Engineering.
-- 💻 Focused on Java Full Stack Development.
-- ⚙️ Interested in backend engineering using Java and Spring Boot.
-- 🎨 Developing frontend skills with React.js and JavaScript.
-- 🔐 Interested in secure authentication and authorization.
-- 🗄️ Working with relational databases and ORM technologies.
-- 🐳 Exploring Docker and Kubernetes.
-- ☁️ Learning AWS cloud infrastructure and deployment.
-- 🤝 Interested in collaborative software development.
-- 📈 Continuously learning modern software engineering practices.
+- 🎓 B.Tech Graduate in Electronics and Communication Engineering.
+- 💻 Interested in Java Full Stack Development and Software Engineering.
+- 🔭 Working on full-stack application development.
+- 🌱 Learning scalable backend architecture, cloud computing, and DevOps.
+- 🔐 Interested in application security, authentication, and API development.
+- ☁️ Exploring Docker, Kubernetes, and AWS.
+- 🤝 Interested in collaborating on practical software engineering projects.
 
 ---
 
-# 🧰 TECHNICAL SKILLS
+## 🛠️ Technical Skills
 
-## ☕ Backend Development
+### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring" />
-</p>
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-- Core Java and Object-Oriented Programming.
-- Collections Framework and Generics.
-- Exception Handling.
-- Java 8 Features, Streams and Lambda Expressions.
-- Spring Boot and Spring MVC.
-- Spring Data JPA and Hibernate.
-- Spring Security and JWT Authentication.
-- JDBC and Database Connectivity.
-- RESTful API Development.
-- Dependency Injection.
-- Layered Architecture.
-- Microservices Fundamentals.
+### Backend Development
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-## ⚛️ Frontend Development
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
+### DevOps & Cloud
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-- HTML5 and Semantic HTML.
-- CSS3 and Responsive Web Design.
-- JavaScript ES6+.
-- React.js and Functional Components.
-- JSX, Props and State.
-- React Hooks (useState, useEffect).
-- React Router.
-- Component-Based Architecture.
-- REST API Integration.
-- Frontend and Backend Communication.
-
-## 🗄️ Database Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-- MySQL and SQL.
-- Relational Database Design.
-- Primary and Foreign Keys.
-- Joins and Subqueries.
-- Database Normalization.
-- Indexing Fundamentals.
-- Transactions and ACID Properties.
-- Hibernate ORM and JPA.
-- Entity Relationships.
-
-## 🐳 Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws" />
-</p>
-
-- Docker and Dockerfile Configuration.
-- Docker Compose.
-- Containerization.
-- Kubernetes Pods, Deployments and Services.
-- AWS EC2.
-- AWS S3.
-- AWS IAM.
-- Cloud Deployment Fundamentals.
-- CI/CD Pipeline Fundamentals.
-- Environment-Based Configuration.
-
-## 🛠️ Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode" />
-</p>
-
-- Git and GitHub.
-- Maven Build Management.
-- Postman API Testing.
-- IntelliJ IDEA.
-- Visual Studio Code.
-- Debugging and Troubleshooting.
-
-## 💡 Computer Science Fundamentals
-
-- Data Structures and Algorithms.
-- Object-Oriented Programming.
-- Database Management Systems.
-- Operating Systems.
-- Computer Networks.
-- Software Engineering.
-- Problem Solving and Analytical Thinking.
+### Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
 ---
 
-# 🏗️ APPLICATION ARCHITECTURE
+## 🚀 Featured Projects
 
-My full-stack development approach focuses on frontend, backend, database integration, security, and deployment.
+### 1. Enterprise E-Commerce Platform
 
-```text
-                 USER
-                   |
-                   v
-            REACT FRONTEND
-                   |
-                   | HTTP / REST APIs
-                   |
-                   v
-           SPRING BOOT BACKEND
-                   |
-          +--------+--------+
-          |        |        |
-          v        v        v
-       SECURITY  SERVICE  CONTROLLER
-          |        |        |
-          v        v        v
-       JWT AUTH  BUSINESS  API LAYER
-                   LOGIC
-                     |
-                     v
-                REPOSITORY
-                     |
-                     v
-                JPA / HIBERNATE
-                     |
-                     v
-                   MYSQL
+**Java | Spring Boot | React.js | MySQL | Spring Security | Docker | AWS**
 
-             DEPLOYMENT LAYER
-                     |
-              +------+------+
-              |             |
-              v             v
-            DOCKER         AWS
-              |
-              v
-          KUBERNETES
-```
+A full-stack e-commerce application designed to manage products, customers, shopping carts, and orders.
 
-## Engineering Principles
+**Key Features**
+- User registration and authentication.
+- Product and category management.
+- REST API development using Spring Boot.
+- React-based responsive user interface.
+- MySQL database integration.
+- Role-based access control.
+- Docker-based application setup.
 
-- Separation of Concerns.
-- Modular Application Development.
-- Reusable React Components.
-- Layered Backend Architecture.
-- Secure Authentication and Authorization.
-- Database Design and Optimization.
-- REST API Standards.
-- Version Control and Code Management.
-- Application Testing and Debugging.
-- Containerization and Deployment.
+[View Repository](#)
+
+### 2. Secure Document Management System
+
+**Java | Spring Boot | React.js | MySQL | JWT | AWS S3 | Docker | Kubernetes**
+
+A secure document management platform for uploading, storing, sharing, and managing documents.
+
+**Key Features**
+- Secure user authentication and authorization.
+- Document upload and storage.
+- Role-based document access.
+- REST API integration.
+- AWS S3 storage integration.
+- Docker containerization.
+- Kubernetes deployment configuration.
+- Document activity tracking.
+
+[View Repository](#)
 
 ---
 
-# 🚀 FEATURED PROJECTS
+## 📚 Currently Learning
 
-## 1. Full Stack E-Commerce Application
-
-**Technology Stack:** Java | Spring Boot | React.js | MySQL | Spring Security | Docker
-
-**Project Overview:**
-
-A full-stack application designed around product management, user management, database integration, and frontend-backend communication.
-
-**Key Features:**
-
-- Product, Category and Brand Management.
-- User Registration and Authentication.
-- RESTful API Development.
-- React-Based User Interface.
-- Frontend and Backend Integration.
-- Database Management using Spring Data JPA.
-- Authentication and Authorization.
-- Docker-Based Application Setup.
-
-## 2. Secure Authentication & Authorization System
-
-**Technology Stack:** Java | Spring Boot | Spring Security | JWT | MySQL | Postman
-
-**Project Overview:**
-
-A backend authentication system designed to secure REST APIs and manage user authentication and authorization.
-
-**Key Features:**
-
-- User Registration and Login.
-- Password Hashing and Validation.
-- JWT-Based Authentication.
-- Role-Based Access Control.
-- Secure REST API Endpoints.
-- UserDetailsService Implementation.
-- DaoAuthenticationProvider Configuration.
-- API Testing using Postman.
-
-## 3. Containerized Full Stack Application
-
-**Technology Stack:** React.js | Spring Boot | MySQL | Docker | Kubernetes | AWS
-
-**Project Overview:**
-
-A full-stack deployment project focusing on containerization, application configuration, and cloud infrastructure.
-
-**Key Features:**
-
-- Frontend and Backend Containerization.
-- Dockerfile Configuration.
-- Docker Compose.
-- Multi-Container Application Management.
-- Kubernetes Deployments and Services.
-- AWS EC2 Infrastructure.
-- Cloud Deployment Workflows.
-
-> Project descriptions should be updated to reflect the features actually implemented. Add the corresponding GitHub repository links and live demos when available.
+- Advanced Java and Spring Boot
+- Microservices Architecture
+- React.js and frontend architecture
+- Spring Security and JWT
+- Docker and Kubernetes
+- AWS Cloud Services
+- CI/CD and automated deployment
+- System Design and scalable application development
 
 ---
 
-# 📚 CURRENTLY LEARNING
+## 🎓 Certifications
 
-- Advanced Java and Spring Boot.
-- Advanced React.js.
-- Spring Security and API Protection.
-- Microservices Architecture.
-- System Design Fundamentals.
-- Database Optimization.
-- Docker and Kubernetes.
-- AWS Cloud Infrastructure.
-- CI/CD Automation.
-- Software Testing and Debugging.
+- Python Basics – Coursera
+- AI Tools – Great Learning
 
 ---
 
-# 🤝 COLLABORATION & SOFTWARE DEVELOPMENT
+## 📊 GitHub Statistics
 
-Interested in collaborating on:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaikjameer507&show_icons=true&theme=github_dark&hide_border=true)
 
-- Full Stack Application Development.
-- Frontend and Backend Integration.
-- REST API Design and Development.
-- Database Design.
-- Code Reviews and Debugging.
-- Git-Based Collaboration.
-- Agile Development Practices.
-- Application Deployment and Maintenance.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaikjameer507&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shaikjameer507&theme=github-dark-blue&hide_border=true)
 
 ---
 
-# 📊 GITHUB STATISTICS
+## 🤝 Connect With Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shaikjameer507&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaikjameer507&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shaikjameer507&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-# 🎓 CERTIFICATIONS
-
-- Python Basics – Coursera.
-- AI Tools – Great Learning.
-
-Additional certifications can be added with verified credential links.
-
----
-
-# 🌐 CONNECT WITH ME
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/shaik-jameer-b0b803414/">
-    <img src="https://img.shields.io/badge/LinkedIn-Shaik%20Jameer-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/shaikjameer507">
-    <img src="https://img.shields.io/badge/GitHub-shaikjameer507-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:shaikjameer507@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
-
-📧 **Email:** shaikjameer507@gmail.com
+- **LinkedIn:** [Shaik Jameer](https://www.linkedin.com/in/shaik-jameer-b0b803414/)
+- **GitHub:** [shaikjameer507](https://github.com/shaikjameer507)
+- **Email:** [shaikjameer507@gmail.com](mailto:shaikjameer507@gmail.com)
 
 ---
 
 <p align="center">
-  <b>Building practical solutions | Exploring modern technologies | Growing as a Software Engineer</b>
+  <b>Building. Learning. Improving. One project at a time.</b>
 </p>
